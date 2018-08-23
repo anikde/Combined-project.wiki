@@ -21,6 +21,12 @@ Best way is to [post an issue](https://github.com/anikde/Combined-project/issues
 
 What one _must not do_ is to linger over a problem for too long, trying to figure out a way on yourself - that is sheer time waste.
 
+
+#### 3) Check Milestones
+
+Check [milestones](https://github.com/anikde/Combined-project/milestones). Feel free to change the due dates as per your convenience.
+
+
 ***
 
 ## Contents
