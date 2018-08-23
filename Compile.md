@@ -10,11 +10,11 @@ We shall use [CMake](https://cmake.org/) to configure the build system.
 
 Make sure you are on the correct branch (of git) and on the root directory of the project. Create a new folder `build` (if that does not exist) using command `mkdir build`. The project root directory should now contain:
 ```
-*.cpp  // some source files
-*.h  // some header files
-build\ // build directory in which we will compile and the executable will be generated
+*.cpp           // some source files
+*.h             // some header files
+build\          // build directory in which we will compile and the executable will be generated
 CMakeLists.txt  // configuration file for building/compiling
-myMain.cpp  // the file that contains main() 
+myMain.cpp      // the file that contains main() 
 README.md
 ```
 Header files will contain documentation of the declared function which will have to be implemented in the corresponding source file. The source file will have `// TODO` written where new code should be place as per the function requirement.
