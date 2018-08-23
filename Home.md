@@ -1,4 +1,4 @@
-Welcome Project wiki!
+Welcome to wiki page of Project!
 
 ***
 
