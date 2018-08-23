@@ -2,7 +2,7 @@ Welcome to wiki page of Project!
 
 ***
 
-### [IMPORTANT] 
+### IMPORTANT
 In case of _**any**_ problem - something not working, difficult to understand, forgot a concept or anything... 
 
 **Contact Immediately**. 
