@@ -1,4 +1,4 @@
-Welcome to the Combined-project wiki!
+Welcome Project wiki!
 
 ***
 
