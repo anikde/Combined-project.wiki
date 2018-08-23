@@ -14,4 +14,4 @@ What one _**must not do**_ is to linger over a problem for too long, trying to f
 ***
 
 * [Git Basics](https://github.com/anikde/Combined-project/wiki/Git-Basics)
-* [Building / Compiling](https://github.com/anikde/Combined-project/wiki/CMake)
+* [Building / Compiling](https://github.com/anikde/Combined-project/wiki/Compiling)
