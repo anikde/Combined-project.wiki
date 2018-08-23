@@ -15,9 +15,7 @@ It is highly recommended to **watch the project** so that you are notified about
 
 #### 2) Post updates / status / issues
 
-In case of _**any**_ problem - something not working, difficult to understand, forgot a concept or anything... 
-
-**Contact Immediately**. 
+In case of _**any**_ problem - something not working, difficult to understand, forgot a concept or anything...  **Contact Immediately**. 
 
 Best way is to [post an issue](https://github.com/anikde/Combined-project/issues). No matter how simple or stupid it may seem - just post it. Even if you yourself solved the issue two minutes later than you posted - its worth it. 
 
