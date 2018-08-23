@@ -1,4 +1,4 @@
-# Building / Compiling with CMake
+# Build / Compile with CMake
 
 This is created as a C++ project. However, it is mostly plain C for now.
 
