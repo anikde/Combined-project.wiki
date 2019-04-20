@@ -1,7 +1,7 @@
 # `Git`ing Started!
 
 We will follow a very simple procedure to maintain our repository. 
-Open a terminal and got to a desired location to download the repository using:
+Open a terminal and go to a desired location to download the repository using:
 ```
 git clone https://github.com/anikde/Combined-project.git
 ```
