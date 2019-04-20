@@ -1,6 +1,12 @@
 # `Git`ing Started!
 
-We will follow a very simple procedure to maintain our repository. Originally the repository had only one branch: `master`. We would like to keep this branch as stable, bug-free and ready to use. That means we will develop our code on a separate branch and once the code is bug-free, tested and ready, we will merge that into `master` branch.
+We will follow a very simple procedure to maintain our repository. 
+Open a terminal and got to a desired location to download the repository using:
+```
+git clone https://github.com/anikde/Combined-project.git
+```
+
+Originally the repository had only one branch: `master`. We would like to keep this branch as stable, bug-free and ready to use. That means we will develop our code on a separate branch and once the code is bug-free, tested and ready, we will merge that into `master` branch.
 
 To see all branches, local (your pc) and remote (github), go to the project root directory (on terminal) and use:
 ```
